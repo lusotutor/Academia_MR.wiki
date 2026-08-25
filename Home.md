@@ -1,3 +1,3 @@
 # Welcome to the Academia_MR wiki!
 
-[text](url)
+[text](https://github.com/lusotutor/Academia_MR/blob/main/Hor%C3%A1rio_2026)
